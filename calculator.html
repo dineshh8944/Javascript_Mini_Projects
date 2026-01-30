@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="container">
+        <input class="display" id="display" value="0">
+           <div class="buttons">
+            <button onclick="valueInCal('(')">(</button>
+            <button onclick="valueInCal(')')">_)</button>
+            <button onclick="clearLastElement()">CE</button>
+            <button onclick="clearAll()">C</button>
+            <button onclick="valueInCal('7')">7</button>
+            <button onclick="valueInCal('8')">8</button>
+            <button onclick="valueInCal('9')">9</button>
+            <button onclick="valueInCal('/')">/</button>
+            <button onclick="valueInCal('4')">4</button>
+            <button onclick="valueInCal('5')">5</button>
+            <button onclick="valueInCal('6')">6</button>
+            <button onclick="valueInCal('*')">*</button>
+            <button onclick="valueInCal('1')">1</button>
+            <button onclick="valueInCal('2')">2</button>
+            <button onclick="valueInCal('3')">3</button>
+            <button onclick="valueInCal('-')">-</button>
+            <button onclick="valueInCal('0')">0</button>
+            <button onclick="totalResult('=')">=</button>
+            <button onclick="valueInCal('.')">.</button>
+            <button onclick="valueInCal('+')">+</button>
+
+           </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

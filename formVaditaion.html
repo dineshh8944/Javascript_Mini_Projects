@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form Validation</title>
+    <style>
+        /* .error {
+            color: red;
+            font-size: 14px;
+        }
+        h2{
+            text-align: center;
+            color: rgb(88, 88, 213);
+        }
+        #myForm {
+            display: grid;
+            justify-content: center;
+            width: 400px;
+            margin-left: 150px;
+        }
+        #myForm {
+            background: rgb(144, 225, 228);
+            border: none;
+            border-radius: 10px;
+        }
+        button{
+            background-color: rgb(122, 122, 230);
+            color: white;
+            border: none;
+            border-radius: 5px;
+        } */
+         /* Simple beginner-friendly styles */
+
+
+h2 {
+    text-align: center;
+    color: rgb(88, 88, 213);
+    margin-bottom: 20px;
+}
+
+
+#myForm {
+    width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    background: rgb(144, 225, 228);
+    border-radius: 10px;
+    display: block;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    box-sizing: border-box;
+}
+
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(122, 122, 230);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: rgb(92, 92, 200);
+}
+
+    </style>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form id="myForm">
+    <label>Name:</label>
+    <input type="text" id="name">
+    <span id="nameError" class="error"></span><br>
+
+    <label>Email:</label>
+    <input type="text" id="email">
+    <span id="emailError" class="error"></span><br>
+
+    <label>Password:</label>
+    <input type="password" id="password">
+    <span id="passError" class="error"></span><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+  
+    document.getElementById("myForm").addEventListener("submit", function(event){
+
+        
+        document.getElementById("nameError").innerHTML = "";
+        document.getElementById("emailError").innerHTML = "";
+        document.getElementById("passError").innerHTML = "";
+
+        let isValid = true;
+
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
+
+        // emtty only ck
+        if(name.trim() === ""){
+            document.getElementById("nameError").innerHTML = "Name cannot be empty";
+            isValid = false;
+        }
+
+        // Email 
+        let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+        if(!email.match(emailPattern)){
+            document.getElementById("emailError").innerHTML = "Enter a valid email";
+            isValid = false;
+        }
+
+        // Password 
+        if(password.length < 6){
+            document.getElementById("passError").innerHTML = "Password must be at least 6 characters";
+            isValid = false;
+        }
+
+        //  invalid sec
+        if(!isValid){
+            event.preventDefault();
+        }
+
+    });
+</script>
+
+</body>
+</html>

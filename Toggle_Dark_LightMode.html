@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Dark and Light mode</title>
+</head>
+<style>
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 10px;
+        text-align: center;
+        padding-top: 150px;
+        display: flex;
+        justify-content: center;
+    }
+    .container{
+        background: rgb(236, 233, 233);
+        width: 400px;
+        border-radius: 5px;
+        padding: 30px;
+    }
+    .btn{
+        border: none;
+        padding: 5px;
+        background-color: cyan;
+        border-radius: 5px;
+    }
+    .dark-mode{
+        background-color:black;
+        color: white;
+    }
+    .dark-mode .container{
+        background-color: rgb(26, 28, 29);
+        color: white;
+    }
+</style>
+<body>
+    <div class="container">
+       <h1>Login in to Mine WebSite</h1>
+       <p>this is page Support to the Toggle modes for Light and Dark themes</p>
+       <button class="theme-toggle">Click dark and Lighting</button>
+    </div>
+</body>
+<script> 
+      const button=document.querySelector(".btn");
+     const body=document.body;
+
+    button.addEventListener("click",()=>{
+        body.classList.toggle("dark-mode");
+
+        if(body.classList.contains("dark-mode")){
+            button.textContent="Click dark and lighting"
+        }
+        else{
+            button.textContent="Click dark and lighting"
+         }
+     });
+
+
+ </script>
+  </html>

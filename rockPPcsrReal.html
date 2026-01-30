@@ -1,0 +1,100 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Cesor</title>
+</head>
+<style>
+    body{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin: 0;
+        background-color: white;
+        text-align: center;
+        padding: 20px;
+    }
+    h1{
+        margin-bottom: 50px;
+    }
+    .buttons{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+    .choice{
+        background: rgb(81, 81, 227);
+        border: none;
+        border-radius: 5px;
+        font-size: 15px;
+        cursor: pointer;
+        color: white;
+        transition: 0.2s;
+    }
+    .choice:hover{
+        background-color: blue;
+        border-radius: 3px;
+    }
+    .result-box{
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 3px 2px 2px black;
+        width:300px ;
+        margin: auto;
+    }
+    .label {font-weight: bold;}
+</style>
+<body>
+    <h1>Rock paper Cesor</h1>
+    <!-- MY choice Button -->
+    <!-- <div class="buttons">
+        <div class="choice" data-choice="Rock">Rock</div>
+        <div class="choice" data-choice="Paper">Paper</div>
+        <div class="choice" data-choice="Cesor">Cesor</div>
+    </div> -->
+
+    <!-- OutPut Box -->
+     <!-- <div class="result-box">
+        <p><span class="label">My Choice</span> <span id="userChoice">-</span></p>
+        <p><span class="label">Computer Choice</span> <span id="cpuChoice">-</span></p>
+        <p><span class="label">result</span> <span id="result">-</span></p>
+     </div>
+
+     <script> -->
+        <!-- //All Element for Display elemts
+        const buttons=document.querySelectorAll(".choice");
+        const userChoiceText=document.getElementById("#userChoice");
+        const cpuChoiceText=document.getElementById("#cpuChoice");
+        const resultText=document.getElementById("#result");
+
+        const choice=['rock','paper','cesor'];
+
+          buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const userChoice = btn.dataset.choice;          
+        const cpuChoice = choices[Math.floor(Math.random() * 3)]; 
+
+        userChoiceText.textContent = userChoice;
+        cpuChoiceText.textContent = cpuChoice;
+
+        let result = '';
+
+        if (userChoice === cpuChoice) {
+          result = "It's a draw!";
+        } else if (
+          (userChoice === 'Rock' && cpuChoice === 'Scissors') ||
+          (userChoice === 'Paper' && cpuChoice === 'Rock') ||
+          (userChoice === 'Scissors' && cpuChoice === 'Paper')
+        ) {
+          result = 'You win!';
+        } else {
+          result = 'You lose!';
+        }
+
+        resultText.textContent = result;
+      });
+    });
+     </script> 
+</body>
+</html>  -->
